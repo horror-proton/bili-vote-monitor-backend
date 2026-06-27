@@ -1,0 +1,33 @@
+{
+  "name": "bili-vote-monitor-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "dep": "wrangler deploy",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.3.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "hono": "^4.12.26",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@hono/node-server": "^2.0.5",
+    "@types/node": "^26.0.0",
+    "@types/pg": "^8.20.0",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.103.0"
+  }
+}
